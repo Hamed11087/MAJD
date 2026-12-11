@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171512">
+  <meta name="description" content="مَجد MAJD — مسابيح مختارة بعناية، حيث تلتقي التفاصيل بالأصالة.">
+  <title>مَجد | MAJD — تفاصيل تستحق البقاء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ink:#171512;--ink2:#211d18;--cream:#f3eee5;--paper:#e9e0d2;
+      --gold:#b99a68;--gold2:#d7bd8f;--muted:#a69a88;--line:rgba(185,154,104,.25);
+      --serif:"Amiri",Georgia,serif;--sans:"IBM Plex Sans Arabic","DM Sans",sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(23,21,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-mark{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);transform:rotate(45deg);font-family:var(--serif);font-size:20px}
+    .brand-mark span{transform:rotate(-45deg)}
+    .brand-name{display:flex;flex-direction:column;line-height:1}
+    .brand-name b{font-family:var(--serif);font-size:27px;letter-spacing:5px;font-weight:400}
+    .brand-name small{font-family:var(--sans);font-size:9px;letter-spacing:3px;color:var(--gold);margin-top:7px}
+    .navlinks{display:flex;align-items:center;gap:34px;color:#d0c6b8;font-size:13px}
+    .navlinks a:hover{color:var(--gold2)}
+    .nav-cta,.button{border:1px solid var(--gold);color:var(--gold2);padding:11px 20px;font-size:12px;letter-spacing:.3px;transition:.25s;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+    .nav-cta:hover,.button:hover{background:var(--gold);color:var(--ink)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 12px}
+    .hero{position:relative;min-height:690px;display:flex;align-items:center;overflow:hidden;background:
+      radial-gradient(ellipse at 72% 48%,rgba(185,154,104,.13),transparent 37%),
+      linear-gradient(90deg,#171512 0%,rgba(23,21,18,.96) 42%,rgba(23,21,18,.45) 100%);}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink),transparent 24%,transparent 80%,var(--ink));pointer-events:none}
+    .hero-image{position:absolute;left:0;top:0;width:58%;height:100%;object-fit:cover;object-position:center 42%;opacity:.67;mask-image:linear-gradient(90deg,black 50%,transparent 100%);filter:saturate(.82)}
+    .hero-content{position:relative;z-index:2;width:min(560px,58%);padding:100px 0 120px}
+    .eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+    h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8vw,94px);line-height:1.08;margin:25px 0 8px}
+    h1 span{display:block;color:var(--gold2);font-size:.52em;letter-spacing:9px;font-family:"DM Sans",sans-serif;font-weight:400;margin-top:16px}
+    .hero p{color:#c5b9a8;max-width:420px;font-size:15px;line-height:2.1;margin:28px 0 34px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+    .button.fill{background:var(--gold);color:var(--ink);font-weight:600}
+    .button.fill:hover{background:var(--gold2)}
+    .hero-note{position:absolute;z-index:3;bottom:44px;right:50%;transform:translateX(50%);font-size:10px;color:#9c907f;letter-spacing:2px;white-space:nowrap}
+    .ornament{color:var(--gold);font-size:20px;margin:0 10px}
+    section{padding:110px 0}
+    .section-head{text-align:center;max-width:620px;margin:0 auto 54px}
+    .section-head .eyebrow{justify-content:center}
+    .section-head h2{font-family:var(--serif);font-size:48px;font-weight:400;margin:12px 0}
+    .section-head p{color:#a99e8f;font-size:14px;line-height:2}
+    .collection{background:var(--cream);color:var(--ink)}
+    .collection .section-head p{color:#756b5d}
+    .collection .eyebrow{color:#8b7049}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .product{background:#e8dfd1;border:1px solid rgba(40,31,20,.1);transition:transform .35s,box-shadow .35s}
+    .product:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(28,20,12,.12)}
+    .product-image{height:330px;overflow:hidden;background:#d8cdbd;position:relative}
+    .product-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .product:hover img{transform:scale(1.045)}
+    .product-info{padding:20px 18px 22px}
+    .product-info small{color:#92774f;font-size:10px;letter-spacing:1.7px}
+    .product-info h3{font-family:var(--serif);font-size:25px;font-weight:400;margin:7px 0 3px}
+    .product-info p{font-size:12px;color:#766d61;margin:0 0 17px}
+    .product-link{font-size:12px;border-bottom:1px solid #b99a68;padding-bottom:5px;color:#6d5635}
+    .story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:90px}
+    .story-visual{position:relative;padding:22px;border:1px solid var(--line)}
+    .story-visual img{display:block;width:100%;height:480px;object-fit:cover;filter:saturate(.8)}
+    .story-visual:before{content:"";position:absolute;inset:0;border:1px solid rgba(215,189,143,.35);transform:translate(12px,12px);pointer-events:none}
+    .story-copy .eyebrow{margin-bottom:20px}
+    .story-copy h2{font-family:var(--serif);font-size:51px;font-weight:400;line-height:1.25;margin:0 0 22px}
+    .story-copy p{color:#b7aa98;font-size:14px;line-height:2.2;margin:0 0 18px}
+    .values{background:#211d18;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+    .value{padding:12px 22px}
+    .value .symbol{font-family:var(--serif);font-size:35px;color:var(--gold2)}
+    .value h3{font-family:var(--serif);font-size:25px;font-weight:400;margin:8px 0}
+    .value p{font-size:12px;color:#a99e8f;line-height:2;margin:0}
+    .closing{text-align:center;padding:110px 24px;background:radial-gradient(ellipse at center,rgba(185,154,104,.12),transparent 60%)}
+    .closing h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,65px);margin:15px 0}
+    .closing p{color:#b5a894;margin:0 auto 28px;max-width:520px;font-size:14px;line-height:2}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:#9e9384;font-size:11px}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .footer-brand{font-family:var(--serif);font-size:23px;color:var(--cream);letter-spacing:4px}
+    .social{display:flex;gap:18px}
+    .social a:hover{color:var(--gold2)}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.open{display:flex}
+    .modal-card{background:var(--cream);color:var(--ink);max-width:760px;width:100%;display:grid;grid-template-columns:1fr 1fr;position:relative}
+    .modal-card img{width:100%;height:420px;object-fit:cover}
+    .modal-copy{padding:45px 30px;align-self:center}
+    .modal-copy h3{font-family:var(--serif);font-size:35px;font-weight:400;margin:0 0 10px}
+    .modal-copy p{color:#6f665b;font-size:13px;line-height:2}
+    .close{position:absolute;top:12px;left:12px;border:0;background:var(--ink);color:white;width:34px;height:34px;cursor:pointer}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.story{gap:40px}.hero-image{width:70%;opacity:.48}.hero-content{width:70%}}
+    @media(max-width:650px){
+      .wrap{width:min(100% - 32px,520px)}.nav{height:70px}.navlinks{display:none;position:absolute;top:70px;right:0;left:0;background:#211d18;padding:22px 25px;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid var(--line)}.navlinks.show{display:flex}.nav-cta{display:none}.menu-btn{display:block}
+      .hero{min-height:680px;align-items:flex-end}.hero-image{width:100%;height:72%;top:0;opacity:.4;mask-image:linear-gradient(180deg,black 20%,transparent 100%)}.hero-content{width:100%;padding:280px 0 110px}.hero p{font-size:13px}.hero-note{bottom:28px}
+      section{padding:78px 0}.section-head{margin-bottom:34px}.section-head h2{font-size:39px}.grid{gap:10px}.product-image{height:230px}.product-info{padding:14px 12px 18px}.product-info h3{font-size:21px}.product-info p{font-size:11px}
+      .story{grid-template-columns:1fr;gap:42px}.story-visual img{height:390px}.story-copy h2{font-size:42px}.value-grid{grid-template-columns:1fr;gap:20px}.value{padding:10px 30px}.footer-inner{flex-direction:column;text-align:center}.modal-card{grid-template-columns:1fr;max-width:420px;max-height:90vh;overflow:auto}.modal-card img{height:280px}.modal-copy{padding:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="MAJD">
+        <span class="brand-mark"><span>م</span></span>
+        <span class="brand-name"><b>MAJD</b><small>مَجْد</small></span>
+      </a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#home">الرئيسية</a><a href="#collection">المجموعة</a><a href="#story">حكاية مَجد</a><a href="#contact">تواصل معنا</a>
+      </nav>
+      <a class="nav-cta" href="#collection">اكتشف المجموعة <span>↙</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/yellow-oval.webp" alt="مسباح بدرجات الأصفر والعاجي">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">أناقة التفاصيل · روح الأصالة</div>
+          <h1>مَجْد<span>MAJD</span></h1>
+          <p>ليست كل التفاصيل عابرة. نحتفي بجمال المسباح، بتفاصيله ولمسته، ونقدّم قطعاً تستحق أن تكون جزءاً من حكايتك.</p>
+          <div class="hero-actions">
+            <a class="button fill" href="#collection">اكتشف المسابيح <span>←</span></a>
+            <a class="button" href="#story">عن مَجد</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-note">CRAFTED WITH CHARACTER <span class="ornament">✦</span> MADE TO BE KEPT</div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">اختيارات مَجد</div>
+          <h2>تفاصيل تلفت النظر</h2>
+          <p>تعرّف على مجموعة مختارة من المسابيح، بتدرجات لونية ونقوش تمنح كل قطعة حضورها الخاص.</p>
+        </div>
+        <div class="grid">
+          <article class="product">
+            <div class="product-image"><img src="assets/golden-columns.webp" alt="مسباح أصفر بتصميم أسطواني"></div>
+            <div class="product-info"><small>01 / GOLDEN TONES</small><h3>الذهبي المنقوش</h3><p>تدرجات دافئة وتفاصيل لافتة.</p><a class="product-link" href="#" data-product="0">اكتشف القطعة ↙</a></div>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="assets/yellow-oval.webp" alt="مسباح بيضاوي بدرجات الأصفر والعاجي"></div>
+            <div class="product-info"><small>02 / SOFT AMBER</small><h3>العاجي والذهبي</h3><p>تباين هادئ ولمسة كلاسيكية.</p><a class="product-link" href="#" data-product="1">اكتشف القطعة ↙</a></div>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="assets/ivory-striped.webp" alt="مسباح عاجي بخطوط ذهبية"></div>
+            <div class="product-info"><small>03 / IVORY LINE</small><h3>الأبيض المخطّط</h3><p>خطوط ذهبية تمنح القطعة تميّزاً.</p><a class="product-link" href="#" data-product="2">اكتشف القطعة ↙</a></div>
+          </article>
+          <article class="product">
+            <div class="product-image"><img src="assets/honey-round.webp" alt="مسباح حبات دائرية بلون عسلي"></div>
+            <div class="product-info"><small>04 / HONEY GLOW</small><h3>العسلي الدافئ</h3><p>حبات مستديرة بدرجات طبيعية.</p><a class="product-link" href="#" data-product="3">اكتشف القطعة ↙</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="wrap story">
+        <div class="story-visual"><img src="assets/ivory-striped.webp" alt="تفاصيل مسباح عاجي بخطوط ذهبية"></div>
+        <div class="story-copy">
+          <div class="eyebrow">حكاية مَجد</div>
+          <h2>قيمة التفاصيل<br>في كل حبّة.</h2>
+          <p>في مَجد، نؤمن أن جمال المسباح يبدأ من تفاصيله؛ من تناسق الحبات إلى اللون والملمس وطريقة تقديمه.</p>
+          <p>نطمح إلى تقديم تجربة تجمع الذوق الرفيع بروح التراث، مع عناية بالتفاصيل من اختيار القطعة حتى لحظة وصولها إليك.</p>
+          <a class="button" href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="wrap value-grid">
+        <div class="value"><div class="symbol">✧</div><h3>اختيار بعناية</h3><p>نهتم بالتفاصيل البصرية وتناسق كل قطعة.</p></div>
+        <div class="value"><div class="symbol">◇</div><h3>ذوق أصيل</h3><p>روح مستوحاة من التراث بلمسة معاصرة.</p></div>
+        <div class="value"><div class="symbol">✦</div><h3>تجربة متكاملة</h3><p>نطمح لأن تكون تجربة الاقتناء جزءاً من جمال القطعة.</p></div>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <div class="eyebrow" style="justify-content:center">MAJD · مَجد</div>
+      <h2>قطعة تعبّر عن ذوقك.</h2>
+      <p>المجموعة في بدايتها. تابعنا لاكتشاف القطع الجديدة وتفاصيل الإطلاق القادم.</p>
+      <a class="button fill" href="#collection">تصفّح المجموعة <span>←</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">MAJD <span style="color:var(--gold)">مَجد</span></div>
+      <div>تفاصيل تستحق البقاء · A LEGACY IN EVERY DETAIL</div>
+      <div>© <span id="year"></span> MAJD. جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-label="تفاصيل المنتج">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="إغلاق">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-copy"><small style="color:#92774f;letter-spacing:2px">MAJD COLLECTION</small><h3 id="modalTitle"></h3><p id="modalDesc"></p><p><strong>السعر والتفاصيل: عند الطلب</strong></p><a class="button" href="#contact" id="modalContact">استفسر عن القطعة</a></div>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      {title:"الذهبي المنقوش",desc:"مسباح بتدرجات ذهبية وحبات أسطوانية ذات تفاصيل واضحة.",img:"assets/golden-columns.webp"},
+      {title:"العاجي والذهبي",desc:"مسباح بيضاوي يجمع درجات الأصفر والعاجي في مظهر هادئ.",img:"assets/yellow-oval.webp"},
+      {title:"الأبيض المخطّط",desc:"مسباح بلون عاجي وخطوط ذهبية تضيف تبايناً أنيقاً.",img:"assets/ivory-striped.webp"},
+      {title:"العسلي الدافئ",desc:"مسباح بحبات مستديرة وتدرجات عسلية لافتة.",img:"assets/honey-round.webp"}
+    ];
+    const modal=document.getElementById("productModal");
+    document.querySelectorAll("[data-product]").forEach(link=>{
+      link.addEventListener("click",e=>{
+        e.preventDefault();const p=products[Number(link.dataset.product)];
+        document.getElementById("modalImage").src=p.img;
+        document.getElementById("modalImage").alt=p.title;
+        document.getElementById("modalTitle").textContent=p.title;
+        document.getElementById("modalDesc").textContent=p.desc;
+        modal.classList.add("open");
+      });
+    });
+    document.getElementById("closeModal").addEventListener("click",()=>modal.classList.remove("open"));
+    modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open")});
+    document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("show"));
+    document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show")));
+    document.getElementById("year").textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
